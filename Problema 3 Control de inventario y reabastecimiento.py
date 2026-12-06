@@ -1,8 +1,8 @@
 # ==========================================================
 # FASE 5 - EVALUACIÓN FINAL POA
 # Problema 3: Control de inventario y reabastecimiento
-# Estudiante: [Tu Nombre y Apellido]
-# Grupo: [Tu Grupo]
+# Estudiante: [JEFFERSON ATEHORTUA LOZADA C.C 9772862]
+# Grupo: [213022_285]
 # ==========================================================
 
 # ----------------------
